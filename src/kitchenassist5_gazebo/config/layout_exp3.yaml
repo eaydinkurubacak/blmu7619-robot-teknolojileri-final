@@ -1,0 +1,55 @@
+# Experiment 3: Small-Footprint & FOV Dominance-Boundary Stress (geometry only)
+experiment_name: exp3
+description: "Small-footprint targets testing MLX90614ACC 35 deg FOV dominance boundary (0.76-0.90)"
+objects:
+  - id: obj_1
+    shape: cylinder
+    radius: 0.023
+    height: 0.20
+    x: 0.145
+    y: -0.399
+    z: 0.100
+    color: [0.62, 0.64, 0.68, 1.0]
+  - id: obj_2
+    shape: box
+    sx: 0.048
+    sy: 0.048
+    height: 0.10
+    x: 0.272
+    y: -0.212
+    z: 0.050
+    color: [0.66, 0.64, 0.60, 1.0]
+  - id: obj_3
+    shape: cylinder
+    radius: 0.022
+    height: 0.28
+    x: 0.480
+    y: -0.067
+    z: 0.140
+    color: [0.60, 0.65, 0.65, 1.0]
+  - id: obj_4
+    shape: box
+    sx: 0.046
+    sy: 0.046
+    height: 0.20
+    x: 0.399
+    y: 0.145
+    z: 0.100
+    color: [0.64, 0.62, 0.66, 1.0]
+  - id: obj_5
+    shape: cylinder
+    radius: 0.024
+    height: 0.10
+    x: 0.231
+    y: 0.256
+    z: 0.050
+    color: [0.65, 0.65, 0.62, 1.0]
+  - id: obj_6
+    shape: cylinder
+    radius: 0.025
+    height: 0.27
+    x: 0.148
+    y: 0.457
+    z: 0.135
+    color: [0.61, 0.63, 0.67, 1.0]
+inspection_order: [obj_1, obj_2, obj_3, obj_4, obj_5, obj_6]

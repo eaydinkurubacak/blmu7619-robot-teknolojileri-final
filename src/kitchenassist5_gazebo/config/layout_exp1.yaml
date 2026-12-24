@@ -1,0 +1,56 @@
+# Experiment 1: Multi-Depth & Multi-Height Reference (geometry only)
+experiment_name: exp1
+description: "Multi-depth and multi-height reference layout (3 radial/height tiers)"
+objects:
+  - id: obj_1
+    shape: cylinder
+    radius: 0.040
+    height: 0.10
+    x: 0.129
+    y: -0.320
+    z: 0.050
+    color: [0.62, 0.64, 0.68, 1.0]
+  - id: obj_2
+    shape: box
+    sx: 0.080
+    sy: 0.080
+    height: 0.28
+    x: 0.375
+    y: -0.315
+    z: 0.140
+    color: [0.66, 0.64, 0.60, 1.0]
+  - id: obj_3
+    shape: cylinder
+    radius: 0.042
+    height: 0.20
+    x: 0.416
+    y: -0.088
+    z: 0.100
+    color: [0.60, 0.65, 0.65, 1.0]
+  - id: obj_4
+    shape: box
+    sx: 0.080
+    sy: 0.080
+    height: 0.10
+    x: 0.332
+    y: 0.095
+    z: 0.050
+    color: [0.64, 0.62, 0.66, 1.0]
+  - id: obj_5
+    shape: cylinder
+    radius: 0.042
+    height: 0.28
+    x: 0.349
+    y: 0.337
+    z: 0.140
+    color: [0.65, 0.65, 0.62, 1.0]
+  - id: obj_6
+    shape: box
+    sx: 0.080
+    sy: 0.080
+    height: 0.20
+    x: 0.145
+    y: 0.399
+    z: 0.100
+    color: [0.61, 0.63, 0.67, 1.0]
+inspection_order: [obj_1, obj_2, obj_3, obj_4, obj_5, obj_6]

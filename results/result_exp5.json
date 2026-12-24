@@ -1,0 +1,175 @@
+{
+  "experiment_name": "exp5",
+  "description": "Asymmetric combined stress (3-obj + 2-obj clusters, small diameters, low-e, zig-zag order)",
+  "ground_truth_thresholds_c": {
+    "cold_max": 15.0,
+    "hot_min": 100.0
+  },
+  "background_temperature_c": 25.0,
+  "summary": {
+    "planned_objects_total": 6,
+    "planned_classified_correct": 6,
+    "overall_accuracy": 1.0,
+    "misclassified_count": 0,
+    "timeout_count": 0,
+    "ik_failed_count": 0,
+    "per_class_accuracy": {
+      "COLD": {
+        "total": 2,
+        "correct": 2,
+        "accuracy": 1.0
+      },
+      "WARM": {
+        "total": 2,
+        "correct": 2,
+        "accuracy": 1.0
+      },
+      "HOT": {
+        "total": 2,
+        "correct": 2,
+        "accuracy": 1.0
+      }
+    },
+    "opportunistic_detections_total": 0,
+    "opportunistic_detections_correct": 0,
+    "mission_duration_sim_sec": 79.25,
+    "mission_duration_wall_sec": 181.744
+  },
+  "sensor_statistics": {
+    "total_measurements": 836,
+    "valid_target_measurements": 133,
+    "invalid_measurements": 637,
+    "invalid_ratio": 0.762,
+    "mixed_measurements": 66,
+    "classified_dominance_mean": 0.9068,
+    "classified_dominance_min": 0.8349,
+    "sensor_valid_dominance_mean": 0.8944,
+    "measurement_stability_std_mean_c": 0.1662,
+    "measurement_stability_std_max_c": 0.2739
+  },
+  "planned_results": [
+    {
+      "dominance": 0.9531,
+      "measured_temp_c": 104.9441,
+      "planned_target_id": "obj_4",
+      "predicted_class": "HOT",
+      "sample_count": 10,
+      "sample_std_c": 0.0824,
+      "sim_time_sec": 11.601,
+      "source": "planned",
+      "target_id": "obj_4",
+      "true_class": "HOT",
+      "true_temperature_c": 145.0,
+      "emissivity": 0.58,
+      "correct": true
+    },
+    {
+      "dominance": 0.8656,
+      "measured_temp_c": 116.0241,
+      "planned_target_id": "obj_1",
+      "predicted_class": "HOT",
+      "sample_count": 10,
+      "sample_std_c": 0.107,
+      "sim_time_sec": 21.807,
+      "source": "planned",
+      "target_id": "obj_1",
+      "true_class": "HOT",
+      "true_temperature_c": 165.0,
+      "emissivity": 0.6,
+      "correct": true
+    },
+    {
+      "dominance": 0.9562,
+      "measured_temp_c": 57.3721,
+      "planned_target_id": "obj_6",
+      "predicted_class": "WARM",
+      "sample_count": 10,
+      "sample_std_c": 0.1815,
+      "sim_time_sec": 32.6,
+      "source": "planned",
+      "target_id": "obj_6",
+      "true_class": "WARM",
+      "true_temperature_c": 68.0,
+      "emissivity": 0.75,
+      "correct": true
+    },
+    {
+      "dominance": 0.9654,
+      "measured_temp_c": 14.3899,
+      "planned_target_id": "obj_2",
+      "predicted_class": "COLD",
+      "sample_count": 10,
+      "sample_std_c": 0.1822,
+      "sim_time_sec": 46.7,
+      "source": "planned",
+      "target_id": "obj_2",
+      "true_class": "COLD",
+      "true_temperature_c": 4.0,
+      "emissivity": 0.55,
+      "correct": true
+    },
+    {
+      "dominance": 0.8349,
+      "measured_temp_c": 16.1913,
+      "planned_target_id": "obj_5",
+      "predicted_class": "COLD",
+      "sample_count": 10,
+      "sample_std_c": 0.1704,
+      "sim_time_sec": 60.301,
+      "source": "planned",
+      "target_id": "obj_5",
+      "true_class": "COLD",
+      "true_temperature_c": 6.0,
+      "emissivity": 0.6,
+      "correct": true
+    },
+    {
+      "dominance": 0.8656,
+      "measured_temp_c": 37.533,
+      "planned_target_id": "obj_3",
+      "predicted_class": "WARM",
+      "sample_count": 10,
+      "sample_std_c": 0.2739,
+      "sim_time_sec": 73.501,
+      "source": "planned",
+      "target_id": "obj_3",
+      "true_class": "WARM",
+      "true_temperature_c": 45.0,
+      "emissivity": 0.7,
+      "correct": true
+    }
+  ],
+  "opportunistic_results": [],
+  "ground_truth": {
+    "obj_1": {
+      "true_temperature_c": 165.0,
+      "emissivity": 0.6,
+      "true_class": "HOT"
+    },
+    "obj_2": {
+      "true_temperature_c": 4.0,
+      "emissivity": 0.55,
+      "true_class": "COLD"
+    },
+    "obj_3": {
+      "true_temperature_c": 45.0,
+      "emissivity": 0.7,
+      "true_class": "WARM"
+    },
+    "obj_4": {
+      "true_temperature_c": 145.0,
+      "emissivity": 0.58,
+      "true_class": "HOT"
+    },
+    "obj_5": {
+      "true_temperature_c": 6.0,
+      "emissivity": 0.6,
+      "true_class": "COLD"
+    },
+    "obj_6": {
+      "true_temperature_c": 68.0,
+      "emissivity": 0.75,
+      "true_class": "WARM"
+    }
+  }
+}

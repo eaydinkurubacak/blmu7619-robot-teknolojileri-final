@@ -1,0 +1,13 @@
+# KitchenAssist5 Evaluation Ground-Truth Configuration
+# Onemli ayrim:
+# - Bu dosyadaki cold_max / hot_min esikleri, thermal_world_expX.yaml icindeki
+#   GERCEK nesne sicakliklarindan (T_obj) ground-truth sinifini belirlemek icindir.
+# - thermal_decision.yaml icindeki T_cold_th (24.0 °C) ve T_hot_th (80.0 °C)
+#   esikleri ise emissivity, yansima ve FOV etkisi sonrasindaki OLCULEN sicaklik
+#   uzayinda karar vermek icindir.
+
+thermal_evaluation:
+  ros__parameters:
+    use_sim_time: true
+    cold_max: 15.0    # T_obj <= 15.0 °C -> COLD
+    hot_min: 100.0    # T_obj >= 100.0 °C -> HOT (arasi -> WARM)

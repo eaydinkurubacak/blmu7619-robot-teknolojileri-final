@@ -1,0 +1,30 @@
+# KitchenAssist5 Virtual IR Thermal Sensor Configuration
+# Referans urun: Melexis MLX90614ACC (Datasheet Rev. 021, 02-Jun-2026)
+# Not: Besleme gerilimi (5V/3V) ve elektriksel haberlesme simule edilmez;
+# ACC ve BCC ortak optik/termal olcum ozelliklerine sahiptir.
+
+thermal_sensor_node:
+  ros__parameters:
+    use_sim_time: true
+
+    # --- Referans urun kimligi (Sabitlenen simülasyon referansi) ---
+    sensor_model: MLX90614
+    reference_variant: ACC
+
+    # --- FOV ve 3B Ray-Casting parametreleri ---
+    fov_50_deg: 35.0             # [Datasheet Tablo 19, sf. 37] xCC %50 hassasiyet FOV genisligi
+    fov_cutoff_deg: 30.0         # [Yaklasik model] Sekil 30 (sf. 38) kanat kesme yari acisi
+    num_rays: 512                # [Simulasyon varsayimi] Fibonacci kure kati-aci isin sayisi
+    d_max: 0.15                  # [Simulasyon varsayimi] Azami gecerli algilama mesafesi (m)
+    dominance_threshold: 0.70    # [Simulasyon varsayimi] Baskin nesne esigi [0, 1]
+
+    # --- Termopil ve gurultu modeli ---
+    die_temperature: 25.0        # [Simulasyon varsayimi] Sabit cip sicakligi Ta (°C)
+    emissivity_setting: 1.0      # [Datasheet sf. 5, 13] Fabrika varsayilani (0xFFFF)
+    sensitivity_A: 1.0e-14       # [Yaklasik model] Etkin termopil hassasiyeti A (V/K^4)
+    voltage_noise_stddev: 2.70e-7 # [Yaklasik model] FIR=512 (sqrt(2)*0.18°C @ 25°C, Tablo 11-13 sf. 14-15) (V)
+    measurement_rate: 10.0       # [Datasheet uyumlu] FIR=512 (89-90 ms -> ~11.1 Hz, Tablo 11-13) (Hz)
+
+    # --- Kalibreli nesne sicaklik calisma araligi ---
+    temp_min_c: -70.0            # [Datasheet sf. 1, 5, 30] ACC/BCC alt siniri (°C)
+    temp_max_c: 380.0            # [Datasheet sf. 1, 5, 30] ACC/BCC ust siniri (°C)

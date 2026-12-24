@@ -1,0 +1,59 @@
+# Experiment 5: Combined Asymmetric Stress & Non-Monotonic Zig-Zag Mission (geometry only)
+experiment_name: exp5
+description: "Asymmetric combined stress (3-obj + 2-obj clusters, small diameters, low-e, zig-zag order)"
+objects:
+  # Right 3-object asymmetric cluster (theta = -74..-38 deg)
+  - id: obj_1
+    shape: cylinder
+    radius: 0.025
+    height: 0.10
+    x: 0.095
+    y: -0.332
+    z: 0.050
+    color: [0.62, 0.64, 0.68, 1.0]
+  - id: obj_2
+    shape: box
+    sx: 0.056
+    sy: 0.056
+    height: 0.26
+    x: 0.266
+    y: -0.394
+    z: 0.130
+    color: [0.66, 0.64, 0.60, 1.0]
+  - id: obj_3
+    shape: cylinder
+    radius: 0.025
+    height: 0.10
+    x: 0.272
+    y: -0.212
+    z: 0.050
+    color: [0.60, 0.65, 0.65, 1.0]
+  # Front lone outer tall object
+  - id: obj_4
+    shape: box
+    sx: 0.054
+    sy: 0.054
+    height: 0.28
+    x: 0.487
+    y: 0.051
+    z: 0.140
+    color: [0.64, 0.62, 0.66, 1.0]
+  # Left 2-object tight cluster (theta = +50..+68 deg)
+  - id: obj_5
+    shape: cylinder
+    radius: 0.024
+    height: 0.10
+    x: 0.222
+    y: 0.264
+    z: 0.050
+    color: [0.65, 0.65, 0.62, 1.0]
+  - id: obj_6
+    shape: box
+    sx: 0.054
+    sy: 0.054
+    height: 0.26
+    x: 0.178
+    y: 0.440
+    z: 0.130
+    color: [0.61, 0.63, 0.67, 1.0]
+inspection_order: [obj_4, obj_1, obj_6, obj_2, obj_5, obj_3]

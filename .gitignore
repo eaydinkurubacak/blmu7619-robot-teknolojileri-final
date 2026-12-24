@@ -1,0 +1,29 @@
+# ROS 2 / colcon build artifacts
+build/
+install/
+log/
+.colcon/
+
+# Local report generation files and screenshots (report submitted via CANVAS)
+report/
+report_figures/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# ROS 2 bag / runtime artifacts
+*.bag
+*.db3
+*.mcap
+
+# Editor / OS temporary files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store

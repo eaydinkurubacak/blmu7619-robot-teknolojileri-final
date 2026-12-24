@@ -1,0 +1,9 @@
+# Ground-truth thermal properties for Experiment 2 (read ONLY by thermal_sensor_node & thermal_evaluation)
+background_temperature: 25.0
+objects:
+  obj_1: {temperature:   3.0, emissivity: 0.91}
+  obj_2: {temperature: 240.0, emissivity: 0.94}
+  obj_3: {temperature: 220.0, emissivity: 0.92}
+  obj_4: {temperature:   5.0, emissivity: 0.90}
+  obj_5: {temperature:  44.0, emissivity: 0.90}
+  obj_6: {temperature:  38.0, emissivity: 0.88}

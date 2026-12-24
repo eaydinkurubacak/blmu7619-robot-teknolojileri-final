@@ -1,0 +1,23 @@
+# KitchenAssist5 Thermal Decision Node Configuration
+# Not: Bu dosya yalnizca karar dugumunun olculen sicaklik uzayindaki filtreleme,
+# histerezis ve hareket parametrelerini icerir; gercek nesne sicakliklarini icermez.
+
+thermal_decision_node:
+  ros__parameters:
+    use_sim_time: true
+
+    # --- Olculen sicaklik uzayi siniflandirma esikleri (°C) ---
+    # (evaluation.yaml'deki ground-truth esiklerinden farkli amaca hizmet eder)
+    T_cold_th: 24.0              # Bu esigin alti -> COLD
+    T_hot_th: 80.0               # Bu esigin ustu -> HOT (arasi -> WARM)
+    hysteresis: 2.0              # Sinif degisimi icin histerezis yarim bandi (±2.0 °C)
+
+    # --- Gurultu filtreleme, kararli pencere ve gecersizlik ---
+    stable_window_N: 10          # Ayni target_id icin ardisik kararli ornek sayisi
+    std_max: 1.0                 # Pencere standart sapma ust siniri (°C)
+    valid_debounce: 2            # Gecerli/gecersiz gecis debounce ornek sayisi
+    timeout_sec: 5.0             # MEASURE durumunda kararli pencere zaman asimi (s)
+
+    # --- Yaklasma ve yorunge parametreleri ---
+    measure_height_h: 0.07       # Nesne ust yuzeyi ile sensor arasi dikey mesafe (m)
+    move_duration_sec: 3.0       # Standart eklem hareketi suresi (s)

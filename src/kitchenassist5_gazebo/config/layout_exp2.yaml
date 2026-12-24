@@ -1,0 +1,59 @@
+# Experiment 2: True 2D/3D Spatial Clustering & Hot/Cold Tight Adjacency (geometry only)
+experiment_name: exp2
+description: "True 2D/3D spatial clustering (3 tight pairs, hot/cold adjacency and 16 cm height contrast)"
+objects:
+  # Cluster A (Right, theta = -72..-56 deg)
+  - id: obj_1
+    shape: cylinder
+    radius: 0.034
+    height: 0.10
+    x: 0.107
+    y: -0.328
+    z: 0.050
+    color: [0.62, 0.64, 0.68, 1.0]
+  - id: obj_2
+    shape: box
+    sx: 0.072
+    sy: 0.072
+    height: 0.26
+    x: 0.266
+    y: -0.394
+    z: 0.130
+    color: [0.66, 0.64, 0.60, 1.0]
+  # Cluster B (Front, theta = -10..+8 deg)
+  - id: obj_3
+    shape: box
+    sx: 0.068
+    sy: 0.068
+    height: 0.10
+    x: 0.340
+    y: -0.060
+    z: 0.050
+    color: [0.60, 0.65, 0.65, 1.0]
+  - id: obj_4
+    shape: cylinder
+    radius: 0.036
+    height: 0.26
+    x: 0.470
+    y: 0.066
+    z: 0.130
+    color: [0.64, 0.62, 0.66, 1.0]
+  # Cluster C (Left, theta = +50..+68 deg)
+  - id: obj_5
+    shape: cylinder
+    radius: 0.034
+    height: 0.10
+    x: 0.222
+    y: 0.264
+    z: 0.050
+    color: [0.65, 0.65, 0.62, 1.0]
+  - id: obj_6
+    shape: box
+    sx: 0.072
+    sy: 0.072
+    height: 0.26
+    x: 0.178
+    y: 0.440
+    z: 0.130
+    color: [0.61, 0.63, 0.67, 1.0]
+inspection_order: [obj_1, obj_2, obj_3, obj_4, obj_5, obj_6]
